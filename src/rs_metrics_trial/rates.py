@@ -13,5 +13,7 @@ def base_rate(weight_kg: float) -> float:
 def express_rate(weight_kg: float) -> float:
     """The express rate in euros for a parcel of `weight_kg`."""
     rate = base_rate(weight_kg)
-    surcharge = 4.5 if weight_kg <= 10 else 9.0
+    surcharge = 3.0
+    if weight_kg > 12:
+        surcharge = 6.5
     return rate + surcharge
