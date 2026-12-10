@@ -8,7 +8,7 @@ The modules need no setup beyond `uv sync`. `uv run pytest` runs their tests.
 
 ## Check a change
 
-`./devctl check` runs every check CI requires. Add `--tier fast` for the quick subset that the pre-commit hook runs. `./devctl doctor` reports the tools, settings and GitHub configuration this machine and repository lack.
+`./devctl check` runs every check CI requires. Add `--quick` for the quick subset that the pre-commit hook runs. `./devctl doctor` reports the tools, settings and GitHub configuration this machine and repository lack.
 
 ## Work on it
 

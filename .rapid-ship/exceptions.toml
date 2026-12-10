@@ -10,3 +10,10 @@
 #                            # "vulture.ignore_names:pytestmark", with its settings file as path
 # reason = "Runs the project's own build tool with fixed arguments"
 # remove_when = "The build tool has a Python API"
+
+[[exception]]
+id = "EX-1"
+path = "src/rs_metrics_trial/states.py"
+rule = "UP040"
+reason = "The alias keeps the explicit TypeAlias annotation that a type checker of Python 3.11 reads"
+remove_when = "The project requires Python 3.12 or later"
