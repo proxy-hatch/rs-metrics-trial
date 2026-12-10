@@ -6,7 +6,6 @@ PRICES: dict[str, int] = {
     "pencil": 120,
     "notebook": 450,
     "eraser": 80,
-    "ruler": 150,
 }
 
 
