@@ -1,6 +1,6 @@
 # rs-metrics-trial
 
-rs-metrics-trial is this repository's product. Replace this paragraph with one that says what it does and who uses it.
+rs-metrics-trial is a scratch repository for a live trial of rapid-ship's `./devctl metrics`. It ships nothing, and nothing depends on it.
 
 ## Commands
 
