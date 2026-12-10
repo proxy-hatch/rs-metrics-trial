@@ -1,6 +1,6 @@
 """Discounts."""
 
-DISCOUNT_PERCENT = 10
+DISCOUNT_PERCENT = 15
 
 
 def discounted(cents: int) -> int:
