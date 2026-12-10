@@ -13,3 +13,5 @@ The modules need no setup beyond `uv sync`. `uv run pytest` runs their tests.
 ## Work on it
 
 Agent instructions start at [AGENTS.md](AGENTS.md), which lists the commands, the directory guides and the Rules. The parts of the system and how data moves between them are in [ARCHITECTURE.md](ARCHITECTURE.md).
+
+Scratch note H1: this line is in a pull request that the trial never merges.
