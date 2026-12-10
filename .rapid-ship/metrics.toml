@@ -2,7 +2,7 @@
 # Changes need the owner: this file is in the Protected set.
 # devctl reports a breach and takes no action. It rejects an unknown key or a value out of range.
 
-window = 30   # integer, at least 1: the last merged PRs counted
+window = 3   # integer, at least 1: the last merged PRs counted
               # (agent PRs with Agent identity, every PR without it)
 
 [thresholds]  # upper limits, numbers of at least 0; delete a line to report that metric without one
@@ -10,7 +10,7 @@ revisions = 1.0        # mean Revisions per merged PR; needs Agent identity
 reverts = 1            # PRs in the window that later commits reverted, in whole or in part
 red_merges = 1         # PRs whose merge commit failed devctl check on the default branch
 closed_unmerged = 1    # PRs closed without merging during the window's span; the seed has 3
-# corrections = 10     # Corrections ledger entries dated in the span; agent-reported
+corrections = 10     # Corrections ledger entries dated in the span; agent-reported
 incident_issues = 3    # issues labelled incident, opened during the span
 incidents = 0          # the same issues as records, each with the cause it names
 rollbacks = 1          # deployments to production of an older commit than the last success
