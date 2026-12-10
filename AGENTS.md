@@ -5,7 +5,7 @@ rs-metrics-trial is this repository's product. Replace this paragraph with one t
 ## Commands
 
 - Run `./devctl doctor --settings` first in each Session, unless the Session runs the full `./devctl doctor`; it checks the settings files and asks GitHub nothing.
-- `./devctl check` runs every check CI requires. Add `--tier fast` for the quick subset.
+- `./devctl check` runs every check CI requires. Add `--quick` for the quick subset.
 - `./devctl doctor` reports missing tools, settings and GitHub configuration.
 - `./devctl --help` lists the project's own verbs.
 
