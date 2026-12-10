@@ -1,6 +1,6 @@
 """Taxes."""
 
-TAX_PERCENT = 9
+TAX_PERCENT = 8
 
 
 def with_tax(cents: int) -> int:
