@@ -1,6 +1,6 @@
 """Shipping costs."""
 
-FLAT_RATE_CENTS = 450
+FLAT_RATE_CENTS = 500
 
 
 def shipping_cents(total_cents: int) -> int:
