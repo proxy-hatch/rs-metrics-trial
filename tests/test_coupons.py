@@ -11,5 +11,5 @@ def test_a_known_coupon_has_its_value() -> None:
 
 
 def test_an_unknown_coupon_is_a_usage_error() -> None:
-    with pytest.raises(UsageError, match="unknown coupon"):
+    with pytest.raises(UsageError, match="use one of WELCOME, LOYAL"):
         coupon_cents("NOPE")

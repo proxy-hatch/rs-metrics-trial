@@ -10,4 +10,5 @@ def coupon_cents(code: str) -> int:
     try:
         return COUPON_CENTS[code]
     except KeyError as error:
-        raise UsageError("unknown coupon", "try another code") from error
+        names = ", ".join(COUPON_CENTS)
+        raise UsageError(f"{code} is not a coupon", f"use one of {names}") from error
