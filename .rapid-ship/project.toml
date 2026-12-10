@@ -1,0 +1,39 @@
+# rapid-ship project settings. No secrets. Changes need the owner (Protected set).
+# One table per stack: python, typescript or agnostic.
+# directory is relative to the repository; agnostic stands alone at ".".
+[[stack]]
+name = "python"
+directory = "."
+
+[github]
+# The GitHub repository, written "owner/name".
+repository = "proxy-hatch/rs-metrics-trial"
+# The code owner that CODEOWNERS names, written as CODEOWNERS writes it: "@login" or "@organisation/team".
+code_owner = "@proxy-hatch"
+# Agent identity: each App's ID and slug, as rapid-ship app prints them. 0 and "" mean off.
+# Record both Apps or neither.
+worker_app_id = 0
+worker_app_slug = ""
+reviewer_app_id = 0
+reviewer_app_slug = ""
+
+[escalation]
+# The Mode. true is Walk: the owner merges every pull request. false is Flight.
+every_pr = true
+# true: devctl hook asks the owner before an agent edits a Protected path, in each Harness whose
+# wiring has that ask. false: it never asks. The merge guard still leaves each pull request that
+# touches the Protected set to the owner.
+protected_edits = true
+
+[kit]
+optional = []          # opt-in Kit skills and files: .github/workflows/rapid-ship-metrics.yml, rs-contribute
+exclude = []           # Kit files or directories the project owns instead
+
+[map]
+# Source directories: each child directory needs a guide, and file-size caps their source files at 500 lines.
+source_roots = ["src/rs_metrics_trial"]
+unguided = []
+exclude = []           # directories whose AGENTS.md files are template content
+
+[tests]
+unit = ["tests/unit/**"]   # every other test counts as behavioural

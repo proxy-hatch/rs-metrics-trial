@@ -1,0 +1,787 @@
+# Written by rapid-ship. To own or drop a Kit file, list it under [kit] exclude in project.toml.
+kit_version = "0.2.0"
+
+[[stack]]
+name = "python"
+directory = "."
+
+[variables]
+owner = "proxy-hatch"
+package = "rs_metrics_trial"
+project_name = "rs-metrics-trial"
+repository = "proxy-hatch/rs-metrics-trial"
+
+[[file]]
+path = ".agents/devctl"
+kind = "managed"
+sha256 = "16f57507f085975e229fcc6f8456ea10186ab41af5c1abfb9d295438d82d23c6"
+
+[[file]]
+path = ".agents/hooks.json"
+kind = "seeded"
+template_sha256 = "48c270b994a7c94887ddd832857cc00f40ec046f65f40bb6814159056d2df869"
+
+[[file]]
+path = ".agents/skills/rs-codebase-design/DEEPENING.md"
+kind = "managed"
+sha256 = "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1"
+
+[[file]]
+path = ".agents/skills/rs-codebase-design/DESIGN-IT-TWICE.md"
+kind = "managed"
+sha256 = "52b52e75655a27aea59c6966b410bac82448968ad46ef1ebb9f07c274e3ae010"
+
+[[file]]
+path = ".agents/skills/rs-codebase-design/LICENSE.txt"
+kind = "managed"
+sha256 = "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+
+[[file]]
+path = ".agents/skills/rs-codebase-design/SKILL.md"
+kind = "managed"
+sha256 = "5522b5b206f09f94aa48b51d96206aa10d13b9ec800f177c379b038a4a0370de"
+
+[[file]]
+path = ".agents/skills/rs-diagnosing-bugs/LICENSE.txt"
+kind = "managed"
+sha256 = "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+
+[[file]]
+path = ".agents/skills/rs-diagnosing-bugs/SKILL.md"
+kind = "managed"
+sha256 = "5132732a1f2a218b2a68fdcaedf18601f5b660d48f4c9eb0bd7f8585744df522"
+
+[[file]]
+path = ".agents/skills/rs-diagnosing-bugs/scripts/hitl-loop.template.sh"
+kind = "managed"
+sha256 = "35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503"
+
+[[file]]
+path = ".agents/skills/rs-garden/SKILL.md"
+kind = "managed"
+sha256 = "32f7e1a5d1ed0060e1120ababfc51f419780f08852f2066a999c9803f9c1bb65"
+
+[[file]]
+path = ".agents/skills/rs-health/SKILL.md"
+kind = "managed"
+sha256 = "3adeadcdeb4be4a6a0101ed483d8d8406baa7593514d9301834493dc8a5b8fc1"
+
+[[file]]
+path = ".agents/skills/rs-health/references/audit.md"
+kind = "managed"
+sha256 = "ac4bbe120269331156dc7a4e3b4ae64d46466bc7acccbe989813bb6a6acdc870"
+
+[[file]]
+path = ".agents/skills/rs-health/references/proposed-task.md"
+kind = "managed"
+sha256 = "ce18c35b1b4954f04ef6d15bb642320cdcfd555b8afc80ff37e19930bb611a42"
+
+[[file]]
+path = ".agents/skills/rs-ponytail/PONYTAIL-LICENSE.txt"
+kind = "managed"
+sha256 = "01a6c8b63df20dd3f6cd59474385aaf17cb32e4c1c16e11e34173171735e2fc6"
+
+[[file]]
+path = ".agents/skills/rs-ponytail/SKILL.md"
+kind = "managed"
+sha256 = "3446e24b7ad9f3eb846a1d3def99f06a63d9dbbfae723785c3889010f8469afd"
+
+[[file]]
+path = ".agents/skills/rs-pr/CREDITS.md"
+kind = "managed"
+sha256 = "a7a087127665d7298a72280ef6e19c41ad8404523712a788c8dc3ab414bc2497"
+
+[[file]]
+path = ".agents/skills/rs-pr/LICENSE.txt"
+kind = "managed"
+sha256 = "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+
+[[file]]
+path = ".agents/skills/rs-pr/SKILL.md"
+kind = "managed"
+sha256 = "f05ec02bde20f39bd9de7a6132be44a37ebaa11042e0b2692c0de16b223c8dab"
+
+[[file]]
+path = ".agents/skills/rs-preflight/SKILL.md"
+kind = "managed"
+sha256 = "4b38923b30748d1ce58ff113318e5098286f31e7fe1450eeb69587b5434cc80f"
+
+[[file]]
+path = ".agents/skills/rs-preflight/references/project-metrics.md"
+kind = "managed"
+sha256 = "963bebe3e30997dc485aa650cba38f2c62be19c9685de06ba7687cc9aa52f548"
+
+[[file]]
+path = ".agents/skills/rs-setup/SKILL.md"
+kind = "managed"
+sha256 = "bbe0986080675cd4323eded87b14662f868dc5dd8d64ea804efb39593e6d3af4"
+
+[[file]]
+path = ".agents/skills/rs-setup/references/agent-identity.md"
+kind = "managed"
+sha256 = "b96e278fe3a9735845289aa1c464b5e74224985de00ac62b7b951ac61b5eebb6"
+
+[[file]]
+path = ".agents/skills/rs-setup/references/known-failures.md"
+kind = "managed"
+sha256 = "8bb38ab8d787e6dfaa4e7cc3542b01f806b6a51230d57a6be92a203952504123"
+
+[[file]]
+path = ".agents/skills/rs-setup/references/stylistic-options.md"
+kind = "managed"
+sha256 = "3f230df4158093718c12d3cce5b650ac267a963922a2e899b745b767690c6b75"
+
+[[file]]
+path = ".agents/skills/rs-setup/ruleset.json"
+kind = "managed"
+sha256 = "a96c22d221f1aa38ea617faa4362fcc47e3ad7a435b61dc473c01fc3db711a44"
+
+[[file]]
+path = ".agents/skills/rs-tdd/LICENSE.txt"
+kind = "managed"
+sha256 = "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+
+[[file]]
+path = ".agents/skills/rs-tdd/SKILL.md"
+kind = "managed"
+sha256 = "ad933cb5d85dda5b886a18ba75179ca2219c19bf6533da8f92d70ee489be63b8"
+
+[[file]]
+path = ".agents/skills/rs-tdd/mocking.md"
+kind = "managed"
+sha256 = "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef"
+
+[[file]]
+path = ".agents/skills/rs-tdd/tests.md"
+kind = "managed"
+sha256 = "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
+
+[[file]]
+path = ".agents/skills/rs-writing-for-agents/LICENSE.txt"
+kind = "managed"
+sha256 = "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+
+[[file]]
+path = ".agents/skills/rs-writing-for-agents/SKILL-MECHANICS.md"
+kind = "managed"
+sha256 = "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059"
+
+[[file]]
+path = ".agents/skills/rs-writing-for-agents/SKILL.md"
+kind = "managed"
+sha256 = "46ee278a8e2146cdb937eecdeb27d47480f5dc6fa9b230ae666b58815b18408d"
+
+[[file]]
+path = ".agents/skills/rs-writing/ASD-STE100-SKILL-LICENSE.txt"
+kind = "managed"
+sha256 = "d3c674e8592076c9021a59b55177adbcba6fd7e1710082becb922522b22ec672"
+
+[[file]]
+path = ".agents/skills/rs-writing/SKILL.md"
+kind = "managed"
+sha256 = "dad11c4e34d1c3bb3ae947dd7eab6800fa83a6834d28ce831baf8b53c880c7f0"
+
+[[file]]
+path = ".agents/skills/rs-writing/TECHNICAL-ENGLISH-LICENSE.txt"
+kind = "managed"
+sha256 = "2706e27d551ed6a940cd2dca40588f4f2235896e5e16195fcabf6b1b329ab3c8"
+
+[[file]]
+path = ".claude/settings.json"
+kind = "seeded"
+template_sha256 = "48d63a2812f316e84c31e074fe661406b3c1b02fbfae58d5a5c1d3b34c0c0de7"
+
+[[file]]
+path = ".claude/skills/rs-codebase-design"
+kind = "managed"
+link = "../../.agents/skills/rs-codebase-design"
+
+[[file]]
+path = ".claude/skills/rs-diagnosing-bugs"
+kind = "managed"
+link = "../../.agents/skills/rs-diagnosing-bugs"
+
+[[file]]
+path = ".claude/skills/rs-garden"
+kind = "managed"
+link = "../../.agents/skills/rs-garden"
+
+[[file]]
+path = ".claude/skills/rs-health"
+kind = "managed"
+link = "../../.agents/skills/rs-health"
+
+[[file]]
+path = ".claude/skills/rs-ponytail"
+kind = "managed"
+link = "../../.agents/skills/rs-ponytail"
+
+[[file]]
+path = ".claude/skills/rs-pr"
+kind = "managed"
+link = "../../.agents/skills/rs-pr"
+
+[[file]]
+path = ".claude/skills/rs-preflight"
+kind = "managed"
+link = "../../.agents/skills/rs-preflight"
+
+[[file]]
+path = ".claude/skills/rs-setup"
+kind = "managed"
+link = "../../.agents/skills/rs-setup"
+
+[[file]]
+path = ".claude/skills/rs-tdd"
+kind = "managed"
+link = "../../.agents/skills/rs-tdd"
+
+[[file]]
+path = ".claude/skills/rs-writing"
+kind = "managed"
+link = "../../.agents/skills/rs-writing"
+
+[[file]]
+path = ".claude/skills/rs-writing-for-agents"
+kind = "managed"
+link = "../../.agents/skills/rs-writing-for-agents"
+
+[[file]]
+path = ".codex/hooks.json"
+kind = "seeded"
+template_sha256 = "4f1ab46bf2a2d2a5fc6b71542fe8598c561ef951022b88f73902d43a12c6510c"
+
+[[file]]
+path = ".githooks/pre-commit"
+kind = "managed"
+sha256 = "5c731e9d093143a0e935e2cfef9170b1a9706b2b1403832d0b091945075d74de"
+
+[[file]]
+path = ".github/CODEOWNERS"
+kind = "seeded"
+template_sha256 = "3dfbf1112e86db74ae3e502bdb1007fe9c65731aa649ccb68ebd5513ce86af52"
+
+[[file]]
+path = ".github/workflows/devctl-check.yml"
+kind = "managed"
+sha256 = "27875f67f533e9825c7b0e90643e485a802971db0cde161823362f2a3da6bcd7"
+
+[[file]]
+path = ".gitignore"
+kind = "seeded"
+template_sha256 = "0e3713d01b398ef1152b85cca5e9af584c2477c71a4cce485207d8879ac8917e"
+
+[[file]]
+path = ".rapid-ship/exceptions.toml"
+kind = "seeded"
+template_sha256 = "a1b9065a1fb561fee1e92ac61c825bbe0259931baf360fa9f3c9d03436c8ecb7"
+
+[[file]]
+path = ".rapid-ship/metrics.toml"
+kind = "seeded"
+template_sha256 = "ca0351269b57192f0f9848b71a812e67149e440d58f025d93747637922b376e8"
+
+[[file]]
+path = ".rapid-ship/project.toml"
+kind = "seeded"
+template_sha256 = "8cacaca73b5cb83650dd5870459464b21c100a5f61adab668996e0176e2c49f2"
+
+[[file]]
+path = "AGENTS.md"
+kind = "seeded"
+template_sha256 = "c1f45cc4a6c302a61338bc220aed164f80bf06ddb6afd414b5c850342360a34c"
+
+[[file]]
+path = "ARCHITECTURE.md"
+kind = "seeded"
+template_sha256 = "e086ee1f49a851c4552b7b25ba13283eb0bca5358c5ff980143c9e20f0e31929"
+
+[[file]]
+path = "CLAUDE.md"
+kind = "seeded"
+template_sha256 = "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+
+[[file]]
+path = "README.md"
+kind = "seeded"
+template_sha256 = "6d9a7e730243117166fed915e90b86d3ce6415900f209525136bd0c3075b627c"
+
+[[file]]
+path = "devctl"
+kind = "managed"
+sha256 = "d7c661c1e05f49d537c37ced9a500a4945e69fcc426746026c979613446b89eb"
+
+[[file]]
+path = "docs/AGENTS.md"
+kind = "seeded"
+template_sha256 = "7177ba0c06958b8361b5a2d500fc26bdd0425d54abc33519399eecc567490a2e"
+
+[[file]]
+path = "docs/corrections/README.md"
+kind = "seeded"
+template_sha256 = "52ac440ef66c9bde11d9ceb856cc035b5593fe12ae9a9219c60ff3f805a45343"
+
+[[file]]
+path = "docs/golden-paths/README.md"
+kind = "seeded"
+template_sha256 = "19366be081c1011d0681530575666c173a36ffaa3d2afb4d92d6b5aa7f7b74f6"
+
+[[file]]
+path = "docs/patterns/README.md"
+kind = "seeded"
+template_sha256 = "b7139dc989eaf8aa73ec733841cb8691359cef4bec1091c25da613e07e443c02"
+
+[[file]]
+path = "docs/patterns/python-configuration.md"
+kind = "seeded"
+template_sha256 = "6f6238a4d93bf431fc89a82323ed6a370d1ce395a15f250b7f831b73611be221"
+
+[[file]]
+path = "docs/patterns/python-error-handling.md"
+kind = "seeded"
+template_sha256 = "136a780b6fbd35b05dec2714e0e1206fc7c48b3829b91c33655c481f2e7552cb"
+
+[[file]]
+path = "docs/patterns/python-input-validation.md"
+kind = "seeded"
+template_sha256 = "68ef95d30c5ccf71b5be1fc62bc90bba8fb98cb3afd4bc195fcaac1ff350d271"
+
+[[file]]
+path = "docs/patterns/python-performance.md"
+kind = "seeded"
+template_sha256 = "5e56133edca70e3a806b1e355bfa32ed62da3b2f468e4b5e223e3129008f39c5"
+
+[[file]]
+path = "pyproject.toml"
+kind = "seeded"
+template_sha256 = "1480762113f3495a78bf85612adee2f4c7b6ba20daae6a9d561904431c65de77"
+
+[[file]]
+path = "src/AGENTS.md"
+kind = "seeded"
+template_sha256 = "4297d3c2ee8d880622803f46bc47bf023b537633b6f51374adc75f6225255b94"
+
+[[file]]
+path = "src/rs_metrics_trial/__init__.py"
+kind = "seeded"
+template_sha256 = "71a9ff34153913aa2e13ddddfe77dbcf7232dada287afd234088e7a560bef624"
+
+[[file]]
+path = "src/rs_metrics_trial/errors.py"
+kind = "seeded"
+template_sha256 = "f36b3c4ed30e69185d131bb855f59308887018c73cdc846c709e1671bee9663e"
+
+[[file]]
+path = "src/rs_metrics_trial/inputs.py"
+kind = "seeded"
+template_sha256 = "490f4fa3e1642a836d739ce74dd3956aae2aa0880c13176d32fcd7707d06bedc"
+
+[[file]]
+path = "src/rs_metrics_trial/profiling.py"
+kind = "seeded"
+template_sha256 = "2c3127f9899d31b46b84d6c2dfa00aa1fee9b2b2087e3a69d7cbd56b945b41cb"
+
+[[file]]
+path = "src/rs_metrics_trial/settings.py"
+kind = "seeded"
+template_sha256 = "d00393fa5c645bee4e9d333aa34967186a1c4966b9e8a8c40864fc02bfa902af"
+
+[[file]]
+path = "tests/AGENTS.md"
+kind = "seeded"
+template_sha256 = "da847016f0755c2e1c11e532ea53793b32ea601259d16ded0ca32ae931af2a68"
+
+[[file]]
+path = "tests/test_errors.py"
+kind = "seeded"
+template_sha256 = "5b5aaf848e543ae0991b30bdd8bc8400804abcb50c9bdb5deeaf55bff28effee"
+
+[[file]]
+path = "tests/test_import.py"
+kind = "seeded"
+template_sha256 = "75efc9c7ae38a50d37cd9479bf6175c67eba45e52d8f92f014c3cb800bf3b7fe"
+
+[[file]]
+path = "tests/test_inputs.py"
+kind = "seeded"
+template_sha256 = "9e7ba18d6dc830e97d0b37c4504eeba432bc7d002703e4a93bf7648922d847fb"
+
+[[file]]
+path = "tests/test_profiling.py"
+kind = "seeded"
+template_sha256 = "33f29cf5ea7992042a734f2c8879b0b16f168d95d608ee09de973356018cf458"
+
+[[file]]
+path = "tests/test_settings.py"
+kind = "seeded"
+template_sha256 = "eef934d077dec89169d371e587c6eece0b4c4b7bd7291e596cd168b478793bb8"
+
+[[file]]
+path = "tools/AGENTS.md"
+kind = "seeded"
+template_sha256 = "1b98e53aa96cc55262fb7034087fe145899757b7d8312b29f33a34932f07e877"
+
+[[file]]
+path = "tools/devctl/.gitignore"
+kind = "managed"
+sha256 = "ae7de5051fe720987a3edea876f0bd6e66e6c577d5bdd47b6bf55e6ef74cc2ce"
+
+[[file]]
+path = "tools/devctl/devctl/__init__.py"
+kind = "managed"
+sha256 = "1d92b98236b910d30f536179149df2bfa8fd5170beedbdeb5f1915216223d1a7"
+
+[[file]]
+path = "tools/devctl/devctl/check/__init__.py"
+kind = "managed"
+sha256 = "18dd6d2597d5702c0ede74a53b5d83a7760f440da11018dab93c575fdab3a55a"
+
+[[file]]
+path = "tools/devctl/devctl/check/diff.py"
+kind = "managed"
+sha256 = "0ed56ffbcd045c3f89db38bfef1abd79bfc266b77aaaafa915896be059eaed28"
+
+[[file]]
+path = "tools/devctl/devctl/check/evidence.py"
+kind = "managed"
+sha256 = "e2c0e4626d3f091ccb94672b1baa7dcd535f3daf8c830969326547369c4aa496"
+
+[[file]]
+path = "tools/devctl/devctl/check/exceptions.py"
+kind = "managed"
+sha256 = "c669a0bb9083f920735543b9087e87842512e83421bae1d92304f048ef6546df"
+
+[[file]]
+path = "tools/devctl/devctl/check/filesize.py"
+kind = "managed"
+sha256 = "56ed23004d75097905fb2d50d9f4e275c367c895cc769841c16d69e0d83b605a"
+
+[[file]]
+path = "tools/devctl/devctl/check/kit.py"
+kind = "managed"
+sha256 = "761f21dabe9a04537f41b0471c44578f14949dd3ede7e04a940ac145f9c7dbe2"
+
+[[file]]
+path = "tools/devctl/devctl/check/map.py"
+kind = "managed"
+sha256 = "7885bb1befa21b911c3597a6972dbf2ebb84ed1806cf4c1e4500e1687a0efb41"
+
+[[file]]
+path = "tools/devctl/devctl/check/map_ledger.py"
+kind = "managed"
+sha256 = "d23669b8ac2f7a6b549ba940751d46ac852577881939b2347d8d822308895fab"
+
+[[file]]
+path = "tools/devctl/devctl/check/map_skills.py"
+kind = "managed"
+sha256 = "fb09f7fe31d0e97dad89465e923c50c451911d8844c6f5e4b048421ec68eecba"
+
+[[file]]
+path = "tools/devctl/devctl/check/markdown.py"
+kind = "managed"
+sha256 = "29f1a0aee0e5a0322b5b104a1fc27b8bba2a856b2f82ba53d91584186383390e"
+
+[[file]]
+path = "tools/devctl/devctl/check/references.py"
+kind = "managed"
+sha256 = "e6c5febb214bf2b4204eee4353f6967ed7f1a9c9b0e27f9253e2ff887d357777"
+
+[[file]]
+path = "tools/devctl/devctl/check/stacks/__init__.py"
+kind = "managed"
+sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[file]]
+path = "tools/devctl/devctl/check/stacks/agnostic.py"
+kind = "managed"
+sha256 = "51f42246e0244edb0b48fe72d984091a68ef48da0f38f34997fcff47091a826f"
+
+[[file]]
+path = "tools/devctl/devctl/check/stacks/python.py"
+kind = "managed"
+sha256 = "208bdf894b59a90bdbf4faf96f45ca7c7de81cd43b5381c6af1f42cfc7f08e05"
+
+[[file]]
+path = "tools/devctl/devctl/check/stacks/python_dead_code.py"
+kind = "managed"
+sha256 = "d32b198aa22ee42f7bc6ab664d28157fa282d4eb8955ccee227c56f49cbac9a9"
+
+[[file]]
+path = "tools/devctl/devctl/check/stacks/typescript.py"
+kind = "managed"
+sha256 = "7cb85e888efbbf37901d47a7e1af00651d733b0f92ba840c7b0add88de5dd6bd"
+
+[[file]]
+path = "tools/devctl/devctl/check/stacks/typescript_references.py"
+kind = "managed"
+sha256 = "1c1ba9a32b0fa2b7bd01e2352e96dffc8a421c942d9fe81c93a7b3ee427d6cc4"
+
+[[file]]
+path = "tools/devctl/devctl/check/stacks/typescript_suppressions.py"
+kind = "managed"
+sha256 = "35cfe701370350311fa49a13f7c91e3349f16297e41524135559c4fa380cac38"
+
+[[file]]
+path = "tools/devctl/devctl/check/stacks/vitest.py"
+kind = "managed"
+sha256 = "c47fbd64b475f7dab51c377a83ed93259c639dea341c2c7e95a7f191a35b08ea"
+
+[[file]]
+path = "tools/devctl/devctl/check/stacks/vitest_tokens.py"
+kind = "managed"
+sha256 = "cea65202aa5b85f48cd1bd1444c8a197adad8a5803158e7d979cf62662ef7ef1"
+
+[[file]]
+path = "tools/devctl/devctl/check/steps.py"
+kind = "managed"
+sha256 = "ad14af2d31b99a338df55a9d5ad14e9781d6abe6e66a4413d83fbeb1fa02d708"
+
+[[file]]
+path = "tools/devctl/devctl/check/tracked.py"
+kind = "managed"
+sha256 = "d19762c6d0036b7144d006586c9f27d358a5da7af31d37b1cea4a3b14f011e2d"
+
+[[file]]
+path = "tools/devctl/devctl/cli.py"
+kind = "managed"
+sha256 = "a4b79c4c05dd4b49151728c93ae8f6edeacf824ab7ca8abcb87a77a547c7ba7d"
+
+[[file]]
+path = "tools/devctl/devctl/codeowners.py"
+kind = "managed"
+sha256 = "06c088bb217f42507af93c9d67b66b7e8143af61ff7360d09a50c3f99ab9d029"
+
+[[file]]
+path = "tools/devctl/devctl/command_line.py"
+kind = "managed"
+sha256 = "1786c41309e52ceaeed11610b8abcffa90b149fab773a59e09566337bf2e57d4"
+
+[[file]]
+path = "tools/devctl/devctl/doctor.py"
+kind = "managed"
+sha256 = "e5884145b73347085334cc656ae51824c43d4b5396cc7c26b0cf961a6ca21b0d"
+
+[[file]]
+path = "tools/devctl/devctl/doctor_github.py"
+kind = "managed"
+sha256 = "a7626ffa38bccbfdbbde90e410fef4e38f5a80b9d1b1ccdff0a840717f19ed8f"
+
+[[file]]
+path = "tools/devctl/devctl/doctor_items.py"
+kind = "managed"
+sha256 = "fb9231ab67fd6cd3fba6db3a12cbc77d216991c9b286246d49dc7705336775ae"
+
+[[file]]
+path = "tools/devctl/devctl/doctor_local.py"
+kind = "managed"
+sha256 = "f641e09cc0a51b1ed8e8289c41bd2990f48900df9e796fd05d435e8d4caa5464"
+
+[[file]]
+path = "tools/devctl/devctl/doctor_rules.py"
+kind = "managed"
+sha256 = "801a935d0d81213f94051e2405e0f99e207d975a593e04223fda539d30f29edb"
+
+[[file]]
+path = "tools/devctl/devctl/doctor_skills.py"
+kind = "managed"
+sha256 = "27e508d3763bbdcd3e6ab8084ddd994c0a35209fd8a9aa89421c25cd941d4b3e"
+
+[[file]]
+path = "tools/devctl/devctl/doctor_typescript.py"
+kind = "managed"
+sha256 = "6ce52665b7088fe5088db06648af1cf2deac75b689e814ec77d9d6647f1ec843"
+
+[[file]]
+path = "tools/devctl/devctl/doctor_wiring.py"
+kind = "managed"
+sha256 = "3e47843bb6c2e838c2c828bbd63bb7e41ad75e97cc453d3c26a2f29605611164"
+
+[[file]]
+path = "tools/devctl/devctl/github/__init__.py"
+kind = "managed"
+sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[file]]
+path = "tools/devctl/devctl/github/api.py"
+kind = "managed"
+sha256 = "156d293124d7fbdcf56ff5e2f8f063171f744201c00617c75fc7bde327ac0fd4"
+
+[[file]]
+path = "tools/devctl/devctl/github/app.py"
+kind = "managed"
+sha256 = "812da8d0933bcf7ce047aaca0fc07c0ef5d2ac573320d735d4bf06113f9878bd"
+
+[[file]]
+path = "tools/devctl/devctl/github/askpass.py"
+kind = "managed"
+sha256 = "506891f77aac35312676963e58654da70f7806c62b74ad6686e2faf055df9c7a"
+
+[[file]]
+path = "tools/devctl/devctl/harness.py"
+kind = "managed"
+sha256 = "4933dca054236b13c341f5bb18d942f4173f3aa88141d7647910c53089b9b88a"
+
+[[file]]
+path = "tools/devctl/devctl/hook.py"
+kind = "managed"
+sha256 = "02b0748823b29f1a933022ca6d87406abcdbe0d354b7cd8debb01f4821fe31e6"
+
+[[file]]
+path = "tools/devctl/devctl/hook_protocols.py"
+kind = "managed"
+sha256 = "5c5e26bdf26db88f6a4522d1c30da669fdc4c1c4f63630c848fdc21a840d156c"
+
+[[file]]
+path = "tools/devctl/devctl/identity.py"
+kind = "managed"
+sha256 = "3cceedc023ce6acf389d6057548d0f1a3be23fb736a0e3335d7fa75ff50d353b"
+
+[[file]]
+path = "tools/devctl/devctl/jsonc.py"
+kind = "managed"
+sha256 = "68cc7ed73cedbbf05952c4e58cc88887587113960048c6c693e0901f66488ee4"
+
+[[file]]
+path = "tools/devctl/devctl/ledger.py"
+kind = "managed"
+sha256 = "46882794e2f9cac0987b5df585b45bc1f0514501531bdb835376474cb725e7c5"
+
+[[file]]
+path = "tools/devctl/devctl/merge_guard.py"
+kind = "managed"
+sha256 = "0e67998d89055af7875963c1600f7ecd8781add269b467eb6e6b8338abadcad7"
+
+[[file]]
+path = "tools/devctl/devctl/merge_guard_github.py"
+kind = "managed"
+sha256 = "ed4c2250625e72f55dc495de05fef4b5257c36ce85184dbffe960782be037a5b"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/__init__.py"
+kind = "managed"
+sha256 = "64b5a187b0037031957c02b5221276a92430c07257c962336a19c468d3274e57"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/_order.py"
+kind = "managed"
+sha256 = "f450ebb9cef4003696ea182f1fa0eea2c7c654ea6104910385a57cf4f61479fe"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/api.py"
+kind = "managed"
+sha256 = "6e93b0a9f999ef6e2058678459e077c4fa92ef3d3d2f39d8783607c192e59bc1"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/closed_unmerged.py"
+kind = "managed"
+sha256 = "3dd16a8687a86b6b7c128aae483c9624f3f7f0de1cec0557c1fe4f4304d4715b"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/command.py"
+kind = "managed"
+sha256 = "c95618578572ef6e17e069358f2f468e4bc60bfbd289168c2dc0e1d16993ae33"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/corrections.py"
+kind = "managed"
+sha256 = "0969b318892c1cd41943b95ee15cfec36711ba761eb2d8863314cfdaafdbc7c3"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/github.py"
+kind = "managed"
+sha256 = "011513451729b0456b42b7bed5ef11736b4007361966842f9a131fa8a7c63ca5"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/model.py"
+kind = "managed"
+sha256 = "0e023b49dacb8ea5266fecfcc2ff0d2252ce775d30d22ffffe9b4e885448dba7"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/partial_reverts.py"
+kind = "managed"
+sha256 = "86456a51ece0a0cd1089720ccc223d0fbb21ba68dd5f1e3a4ae6fdfd755de6c2"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/post.py"
+kind = "managed"
+sha256 = "6140c56b537a496f4da789c9a4491f161b282fd0139b4d42b3471189222b8543"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/project.py"
+kind = "managed"
+sha256 = "e69ce7f0cb10dac4b05311a5a877ece66c44accbcdbfb7f088ded8c607a46580"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/red_merges.py"
+kind = "managed"
+sha256 = "91b4bf7b0cb1fd595c35ed94cfd35ca1072b1b80fe06f27672abce96a82352a5"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/report.py"
+kind = "managed"
+sha256 = "0685ca5c646a6d9b5ad6a154b7111931ebe24789da39437e23c1f7beca63281c"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/reverts.py"
+kind = "managed"
+sha256 = "0cebe60ae64ab8b187e5be261176e47021462054ebccf363eac2f69f1e381818"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/revisions.py"
+kind = "managed"
+sha256 = "e2de93ac9600989d42d2dbba463605b6ad434cedc10e2f407f3a718f6f4ad4d8"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/settings.py"
+kind = "managed"
+sha256 = "569279e468307ece0f31c623096cdf330a9585e96f204c28687d2060244f3ad9"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/sources.py"
+kind = "managed"
+sha256 = "00299690d7ebc6c56a392a94ac7c61203022209fefde7e1c0759247ada146fc7"
+
+[[file]]
+path = "tools/devctl/devctl/metrics/window.py"
+kind = "managed"
+sha256 = "f509b5381f94fe5432c28d7018bf30d0d311529879338705bb44d71c388aefd6"
+
+[[file]]
+path = "tools/devctl/devctl/node.py"
+kind = "managed"
+sha256 = "3ac0c1157c0d958c26d93bb2479d715347749a0cc4c177c678357bfa56277d1e"
+
+[[file]]
+path = "tools/devctl/devctl/process.py"
+kind = "managed"
+sha256 = "21c0be8461541c00b6acd46617288481793aaeda76215b9ccb6edf318069a904"
+
+[[file]]
+path = "tools/devctl/devctl/program.py"
+kind = "managed"
+sha256 = "109655d99cb70060efe9be3f7ffa5e61e4346eb815ec95c00217cd8ad8e08668"
+
+[[file]]
+path = "tools/devctl/devctl/repo.py"
+kind = "managed"
+sha256 = "d8e4eadbbb3067d847c662eec85c7b2eb61fc028d14e392e82b0eb76e0ae90b6"
+
+[[file]]
+path = "tools/devctl/devctl/settings.py"
+kind = "managed"
+sha256 = "d30db24fccb96592a99cab7328a5b787fc9d9c6c1606d131010e160250fc1d57"
+
+[[file]]
+path = "tools/devctl/devctl_project/__init__.py"
+kind = "seeded"
+template_sha256 = "340f2ee69f0be4dbf63a7fd0f32f59951d06da06e9bc7082005b9711dd046a6c"
+
+[[file]]
+path = "tools/devctl/pyproject.toml"
+kind = "managed"
+sha256 = "57568f297a0df5618780f42e1883e7b22dba2b6f514144d37602c93a0065616d"
+
+[[file]]
+path = "tools/devctl/uv.lock"
+kind = "managed"
+sha256 = "3d47129685619660e44ec15d5964e2ee14d57d26b209e4d7f41fd69910193ca4"
