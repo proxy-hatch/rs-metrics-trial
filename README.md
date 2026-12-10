@@ -1,10 +1,10 @@
 # rs-metrics-trial
 
-rs-metrics-trial is this repository's product. Replace this paragraph with what it does and for whom.
+rs-metrics-trial is a scratch repository for a live trial of rapid-ship's `./devctl metrics`. Its pull requests change, revert, move and close a few small modules, so that the metrics have something to count. It ships nothing: do not depend on it, and do not open pull requests against it.
 
 ## Run it
 
-Replace this section with how to install rs-metrics-trial's dependencies and run it.
+The modules need no setup beyond `uv sync`. `uv run pytest` runs their tests.
 
 ## Check a change
 

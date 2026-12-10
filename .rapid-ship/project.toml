@@ -12,10 +12,10 @@ repository = "proxy-hatch/rs-metrics-trial"
 code_owner = "@proxy-hatch"
 # Agent identity: each App's ID and slug, as rapid-ship app prints them. 0 and "" mean off.
 # Record both Apps or neither.
-worker_app_id = 0
-worker_app_slug = ""
-reviewer_app_id = 0
-reviewer_app_slug = ""
+worker_app_id = 5376519
+worker_app_slug = "proxy-hatch-rs-worker"
+reviewer_app_id = 5376520
+reviewer_app_slug = "proxy-hatch-rs-reviewer"
 
 [escalation]
 # The Mode. true is Walk: the owner merges every pull request. false is Flight.
